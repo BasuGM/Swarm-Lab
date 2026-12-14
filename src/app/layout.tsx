@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import { GeistSans } from "geist/font/sans";
 import "@fontsource/instrument-serif/400.css";
 import "@fontsource/inter/400.css";
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     "Interactive models of swarm intelligence. Change a local rule and watch collective behaviour emerge in the browser.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${GeistSans.variable} dark h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-background text-foreground">
